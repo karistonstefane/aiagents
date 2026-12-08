@@ -2,7 +2,7 @@
 
 Fonte da verdade das instruções dos bots da Checkstore usados pelo Kariston Stefane.
 
-Cada projeto tem o **seu próprio time de bots** (Gerente, Dev, Designer e, quando configurado, Revisor), com memória separada, para evitar mistura de contexto entre clientes. Alguns agentes são **compartilhados** por todos os times (Mestre, Especialista Shopify e Reportador de Horas).
+Cada projeto tem o **seu próprio time de bots** (Gerente, Dev, Designer e, quando configurado, Revisor), com memória separada, para evitar mistura de contexto entre clientes. Alguns agentes são **compartilhados** por todos os times (Mestre, Especialista Shopify, Reportador de Horas, Analista de Performance, Vigia e Vendedor).
 
 ## Estrutura
 
@@ -19,7 +19,7 @@ aiagents/
 ├── shared/                    # regras comuns a todos os bots
 │   ├── workflow.md            # fluxo de uma tarefa, do Jira ao merge
 │   ├── idioma-e-tom.md        # idioma, tom, aprovações, comandos no PC
-│   └── agentes-compartilhados.md  # Mestre, Especialista Shopify, Reportador
+│   └── agentes-compartilhados.md  # Mestre, Especialista, Reportador, Analista, Vigia, Vendedor
 ├── projects/                  # um arquivo por time/projeto
 │   ├── tema-mueller.md
 │   ├── tema-mueller.arquitetura.md
@@ -32,7 +32,15 @@ aiagents/
 │   ├── tema-nuora.md
 │   ├── tema-nuora.arquitetura.md
 │   ├── tema-race-tech.md
-│   └── tema-race-tech.arquitetura.md
+│   ├── tema-race-tech.arquitetura.md
+│   ├── tema-espaco-prime.md
+│   ├── tema-espaco-prime.arquitetura.md
+│   ├── tema-ordo-studios.md
+│   ├── tema-ordo-studios.arquitetura.md
+│   ├── poc-flamengo.md
+│   ├── poc-flamengo.arquitetura.md
+│   ├── poc-elettromec.md
+│   └── poc-elettromec.arquitetura.md
 ├── templates/
 │   ├── project.md             # modelo para projeto novo
 │   ├── arquitetura.md         # modelo do arquivo de arquitetura do projeto
@@ -52,6 +60,10 @@ aiagents/
 | Tema - Made in Guarda | `projects/tema-made-in-guarda.md` | GDA | `checkstore/made-in-guarda` | bot | sim |
 | Tema - Nuora | `projects/tema-nuora.md` | NU | `checkstore/nuoracosmetic` | bot | sim |
 | Tema - Race Tech | `projects/tema-race-tech.md` | RT | `checkstore/race-tech` | bot | sim |
+| Tema - Espaço Prime | `projects/tema-espaco-prime.md` | EP | `checkstore/espaco-prime` | bot | sim |
+| Tema - Ordo Studios | `projects/tema-ordo-studios.md` | PAR | `checkstore/ordo` | bot | sim |
+| POC - Flamengo (**inativo** desde 2026-11-26) | `projects/poc-flamengo.md` | sem projeto (CKS-2638) | `checkstore/poc-flamengo-tema` e `checkstore/poc-flamengo-app` | bot (um por frente) | sim |
+| POC - Elettromec | `projects/poc-elettromec.md` | sem projeto (CKS-2640, CKS-2646, CKS-2647) | `checkstore/elettromec` | bot | sim |
 
 ### Roteamento MUEL/HCL
 
