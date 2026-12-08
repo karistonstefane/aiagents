@@ -4,7 +4,10 @@
   "shared": {
     "mestre": "782dbb7d-7ebf-4570-b3dd-eece7c81b2ef",
     "especialista_shopify": "31a088d9-f6ff-4340-b32b-60ec69376d30",
-    "reportador_de_horas": "b4281eae-73f9-4115-abfc-ceb834d3e2fa"
+    "reportador_de_horas": "b4281eae-73f9-4115-abfc-ceb834d3e2fa",
+    "analista_performance": "49335008-d26c-4039-af68-04863f974d6b",
+    "vigia": "789f5f99-891f-4a32-8824-5ea7f56a084c",
+    "vendedor": "34065e4c-da13-49b3-ae50-d592aef57bb8"
   },
   "legacy_single_team": {
     "$comment": "Bots do time unico atual. Serao desativados ou reaproveitados apos a criacao dos times por projeto.",
@@ -33,10 +36,10 @@
       },
       "architecture": "projects/tema-mueller.arquitetura.md",
       "bots": {
-        "gerente": null,
-        "dev": null,
-        "designer": null,
-        "revisor": null
+        "gerente": "60b2797e-42b0-43c8-a45e-481ed279f39c",
+        "dev": "edb3046e-0ec0-4431-be67-3d70e7876c05",
+        "designer": "40b1abf8-7b2f-43bf-aa27-56150654ce14",
+        "revisor": "70d92ce2-badd-4a0c-9919-6b48e86fb39f"
       }
     },
     "tema-hercules": {
@@ -59,10 +62,10 @@
       },
       "architecture": "projects/tema-hercules.arquitetura.md",
       "bots": {
-        "gerente": null,
-        "dev": null,
-        "designer": null,
-        "revisor": null
+        "gerente": "3e676ba1-0f6d-406f-a328-3fbdadb7e000",
+        "dev": "e16a1395-e19a-4ec3-a0aa-94eab7274572",
+        "designer": "c8a82bdb-c925-4f0b-908c-9aa71c1a9e84",
+        "revisor": "a9cf821f-758f-4ffe-9cc9-20ea2dc2e3a5"
       }
     },
     "app-mueller-hercules": {
@@ -86,9 +89,9 @@
       },
       "architecture": "projects/app-mueller-hercules.arquitetura.md",
       "bots": {
-        "gerente": null,
-        "dev": null,
-        "designer": null
+        "gerente": "9c074c04-a7ba-447d-ae0a-6f8a25472872",
+        "dev": "8cf9973a-9b84-46e7-959b-bae92aa19f33",
+        "designer": "4eb51e3d-089a-4bf3-af08-9a0338f00aeb"
       }
     },
     "tema-made-in-guarda": {
@@ -111,10 +114,10 @@
       },
       "architecture": "projects/tema-made-in-guarda.arquitetura.md",
       "bots": {
-        "gerente": null,
-        "dev": null,
-        "designer": null,
-        "revisor": null
+        "gerente": "6051d264-7aaa-4961-b24e-4150afd67f18",
+        "dev": "a83f53ed-7877-49bb-8180-994bfd31163f",
+        "designer": "c093452d-4074-4ae7-a247-3f257c53fd6f",
+        "revisor": "d265e22d-3dcf-45c1-9bff-6159ee6253d2"
       }
     },
     "tema-nuora": {
@@ -137,10 +140,10 @@
       },
       "architecture": "projects/tema-nuora.arquitetura.md",
       "bots": {
-        "gerente": null,
-        "dev": null,
-        "designer": null,
-        "revisor": null
+        "gerente": "c1489ca0-17d0-4b1a-817f-dce4a17e9610",
+        "dev": "9ae7dfd8-7ea6-44ef-b3e7-680249cfed45",
+        "designer": "ad1e4173-6de9-4a71-a714-bfbb92cfc99e",
+        "revisor": "51ff08eb-c0a8-4abd-ae87-641a29235177"
       }
     },
     "tema-race-tech": {
@@ -167,6 +170,139 @@
         "dev": "562cffcd-547b-499f-b478-f49bf0919c17",
         "designer": "9b008c10-0c0c-4c67-80eb-ae0e161fbaf9",
         "revisor": "fc976250-6554-4648-be5f-38460e7c41c8"
+      }
+    },
+    "tema-espaco-prime": {
+      "name": "Tema - Espaço Prime",
+      "file": "projects/tema-espaco-prime.md",
+      "jira": [
+        "EP"
+      ],
+      "review": {
+        "revisor": "bot",
+        "revisor_github": null,
+        "deploy": "Kariston"
+      },
+      "forwards_to_mestre": [
+        "EP"
+      ],
+      "design": {
+        "designer": "sim",
+        "figma": "não informado"
+      },
+      "architecture": "projects/tema-espaco-prime.arquitetura.md",
+      "bots": {
+        "gerente": "05d94d88-69ce-4d63-ba04-a71a00791ed0",
+        "dev": "f06f78de-3e3c-4646-b123-02f84b0ade4a",
+        "designer": "a522b907-9a6e-4229-bb1e-5bb4463b244e",
+        "revisor": "1c99e6a5-ad67-4b14-a4a9-ef95cd2f5cc4"
+      }
+    },
+    "tema-ordo-studios": {
+      "name": "Tema - Ordo Studios",
+      "file": "projects/tema-ordo-studios.md",
+      "jira": [
+        "PAR"
+      ],
+      "review": {
+        "revisor": "bot",
+        "revisor_github": null,
+        "deploy": "Kariston"
+      },
+      "forwards_to_mestre": [
+        "PAR"
+      ],
+      "design": {
+        "designer": "sim",
+        "figma": "não há"
+      },
+      "architecture": "projects/tema-ordo-studios.arquitetura.md",
+      "bots": {
+        "gerente": "f6e2b5cb-c786-49dc-8d93-cd2402010c31",
+        "dev": "7e2ad072-929b-4b20-bb33-a3b5293b7164",
+        "designer": "723dec1f-2737-463c-93ca-7e2fa5c322d4",
+        "revisor": "16b9479d-ab4b-4896-8813-cdd372ec906c"
+      }
+    },
+    "poc-flamengo": {
+      "name": "POC - Flamengo",
+      "file": "projects/poc-flamengo.md",
+      "jira": [
+        "CKS-2638"
+      ],
+      "jira_note": "Sem projeto proprio: tarefa da POC CKS-2638; reunioes na CKS-2623.",
+      "review": {
+        "revisor": "bot",
+        "revisor_github": null,
+        "deploy": "Kariston",
+        "pairs": {
+          "dev_tema": "revisor_tema",
+          "dev_app": "revisor_app"
+        }
+      },
+      "forwards_to_mestre": [],
+      "design": {
+        "designer": "sim",
+        "figma": "não informado",
+        "focus": "Tema e Polaris / App Home e extensoes"
+      },
+      "architecture": "projects/poc-flamengo.arquitetura.md",
+      "bots": {
+        "gerente": "07845685-b0fc-4e14-9172-6fbcbffad9e4",
+        "designer": "caa5c1be-e8ab-4af5-87f4-e0b712573873",
+        "dev_tema": "47eef875-24b3-46c8-8e51-301dbedf27ae",
+        "dev_app": "bbedd8ad-7494-47c1-adb1-7e88b0124d11",
+        "revisor_tema": "fc583d6b-0845-4adf-a958-002623d0bcef",
+        "revisor_app": "86495b45-1108-4b8d-acd7-4cfd38afd6eb"
+      },
+      "status": "inativo",
+      "status_note": "Time inativo desde 2026-11-26: a Checkstore saiu do projeto Flamengo e perdeu o acesso de administrador a loja.",
+      "store": "totvsrj-flamengo-dc-qdqdjscj.myshopify.com",
+      "repos": {
+        "tema": {
+          "github": "checkstore/poc-flamengo-tema",
+          "local": "C:\\Users\\Kariston\\projects\\flamengo-poc\\poc-flamengo-tema",
+          "base": "master"
+        },
+        "app": {
+          "github": "checkstore/poc-flamengo-app",
+          "local": "C:\\Users\\Kariston\\projects\\flamengo-poc\\poc-flamengo-app",
+          "base": "master"
+        }
+      },
+      "routing": "O Mestre classifica cada tarefa aprovada como Tema (dev_tema), App (dev_app) ou mista (os dois Devs combinam o contrato via Mestre; cada Revisor revisa sua frente)."
+    },
+    "poc-elettromec": {
+      "name": "POC - Elettromec",
+      "file": "projects/poc-elettromec.md",
+      "jira": [
+        "CKS-2640",
+        "CKS-2646",
+        "CKS-2647"
+      ],
+      "jira_note": "Sem projeto proprio: tarefas da POC em CKS-2640, CKS-2646 e CKS-2647; reunioes internas na CKS-2623.",
+      "review": {
+        "revisor": "bot",
+        "revisor_github": null,
+        "deploy": "Kariston"
+      },
+      "forwards_to_mestre": [],
+      "design": {
+        "designer": "sim",
+        "figma": "não informado"
+      },
+      "architecture": "projects/poc-elettromec.arquitetura.md",
+      "bots": {
+        "gerente": "9ec77a34-e2f8-4ffe-9684-5bdf327fb1a7",
+        "dev": "b942ff1f-aa26-446f-b4b7-e0251736eda9",
+        "designer": "b5f23e32-bb1c-4a5f-927a-a76be745a7d9",
+        "revisor": "aa137a34-3a2e-4103-9e38-4a2de58334dc"
+      },
+      "store": "elettromec-z0ddhr6g.myshopify.com",
+      "repo": {
+        "github": "checkstore/elettromec",
+        "local": "C:\\Users\\Kariston\\projects\\poc-elettromec",
+        "base": "main"
       }
     }
   }
