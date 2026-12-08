@@ -2,7 +2,7 @@
 
 Fonte da verdade das instruções dos bots da Checkstore usados pelo Kariston Stefane.
 
-Cada projeto tem o **seu próprio time de bots** (Gerente, Dev, Designer e, quando configurado, Revisor), com memória separada, para evitar mistura de contexto entre clientes. Alguns agentes são **compartilhados** por todos os times (Mestre, Especialista Shopify, Reportador de Horas, Analista de Performance, Vigia e Vendedor).
+Cada projeto tem o **seu próprio time de bots** (Gerente, Dev, Designer e, quando configurado, Revisor), com memória separada, para evitar mistura de contexto entre clientes. Alguns agentes são **compartilhados** por todos os times (Mestre, Especialista Shopify, Reportador de Horas e Analista de Performance). O Vigia e o Vendedor são **agentes avulsos**, não vinculados a projetos. Times que não vamos mais mexer ficam em `projects/arquivados/`.
 
 ## Estrutura
 
@@ -19,7 +19,7 @@ aiagents/
 ├── shared/                    # regras comuns a todos os bots
 │   ├── workflow.md            # fluxo de uma tarefa, do Jira ao merge
 │   ├── idioma-e-tom.md        # idioma, tom, aprovações, comandos no PC
-│   └── agentes-compartilhados.md  # Mestre, Especialista, Reportador, Analista, Vigia, Vendedor
+│   └── agentes-compartilhados.md  # Mestre, Especialista, Reportador, Analista + avulsos (Vigia, Vendedor)
 ├── projects/                  # um arquivo por time/projeto
 │   ├── tema-mueller.md
 │   ├── tema-mueller.arquitetura.md
@@ -37,10 +37,11 @@ aiagents/
 │   ├── tema-espaco-prime.arquitetura.md
 │   ├── tema-ordo-studios.md
 │   ├── tema-ordo-studios.arquitetura.md
-│   ├── poc-flamengo.md
-│   ├── poc-flamengo.arquitetura.md
 │   ├── poc-elettromec.md
-│   └── poc-elettromec.arquitetura.md
+│   ├── poc-elettromec.arquitetura.md
+│   └── arquivados/            # times arquivados: projeto, arquitetura, instruções e perfis dos bots
+│       ├── README.md          # o que é arquivar e como recriar um time
+│       └── poc-flamengo/      # poc-flamengo.md, poc-flamengo.arquitetura.md, bots/
 ├── templates/
 │   ├── project.md             # modelo para projeto novo
 │   ├── arquitetura.md         # modelo do arquivo de arquitetura do projeto
@@ -62,8 +63,15 @@ aiagents/
 | Tema - Race Tech | `projects/tema-race-tech.md` | RT | `checkstore/race-tech` | bot | sim |
 | Tema - Espaço Prime | `projects/tema-espaco-prime.md` | EP | `checkstore/espaco-prime` | bot | sim |
 | Tema - Ordo Studios | `projects/tema-ordo-studios.md` | PAR | `checkstore/ordo` | bot | sim |
-| POC - Flamengo (**inativo** desde 2026-11-26) | `projects/poc-flamengo.md` | sem projeto (CKS-2638) | `checkstore/poc-flamengo-tema` e `checkstore/poc-flamengo-app` | bot (um por frente) | sim |
 | POC - Elettromec | `projects/poc-elettromec.md` | sem projeto (CKS-2640, CKS-2646, CKS-2647) | `checkstore/elettromec` | bot | sim |
+
+### Times arquivados
+
+Não são sincronizados nem acionados. Os bots são excluídos depois do merge do arquivamento; as instruções e os perfis ficam guardados para recriar o time se for preciso (ver `projects/arquivados/README.md`).
+
+| Time | Pasta | Arquivado em |
+|---|---|---|
+| POC - Flamengo | `projects/arquivados/poc-flamengo/` | 2026-12-08 |
 
 ### Roteamento MUEL/HCL
 
@@ -116,6 +124,8 @@ O repositório é mantido **sincronizado** com os bots:
    - mudou `roles/<papel>.md` → todos os bots daquele papel;
    - mudou `projects/<projeto>.md` → os bots daquele time (se a seção **Revisão** mudar de `bot` para `github`, o Mestre desativa o Revisor do time; de `github` para `bot`, cria o Revisor).
 4. O Mestre atualiza os bots e registra no `registry.json` o commit aplicado.
+
+Times com `status: "arquivado"` no `registry.json` (em `projects/arquivados/`) ficam fora da sincronização.
 
 Só o conteúdo da `main` vale. Branches e PRs abertos não são aplicados.
 

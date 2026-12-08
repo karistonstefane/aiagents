@@ -4,7 +4,7 @@
 
 ## Visão geral
 
-- Loja da Ordo Studios (marca ligada a Ordem Paranormal): domínio `ordostudios.com`. Domínio myshopify: `ordem-paranormal.myshopify.com`. Modelo aparente: B2C. Plano Shopify: **não é Plus** (resposta do cliente na PAR-68, 03/12/2026).
+- Loja da Ordo Studios (marca ligada a Ordem Paranormal): domínio `ordostudios.com`. Domínio myshopify: `ordem-paranormal.myshopify.com`. Modelo aparente: B2C. Plano Shopify: **Grow** (Kariston, 08/12/2026).
 - Tema publicado, conectado à branch `master`. Pelos commits do Shopify bot ("Update from Shopify for theme ordo/master"), o nome do tema no admin parece ser `ordo/master`. Base **Volume 7.0.0** (Staylime, tema comprado na loja Shopify). Id numérico: não informado.
 - É a loja de **produção**. Não há loja de desenvolvimento. Qualquer merge ou push na `master` vai direto para a loja ao vivo.
 
@@ -25,7 +25,7 @@
 
 ## Apps instalados e extensões
 
-- Não informado no repositório. O pop-up de aceite de cookies da PAR-65 não aparece no código do tema (não há a palavra "cookie"); pode ser um app ou o banner de privacidade da Shopify, e não a section `popup` do Volume. Confirmar antes de alterar o tema.
+- Não informado no repositório. O pop-up de aceite de cookies (PAR-65, concluída) não aparece no código do tema (não há a palavra "cookie"); pode ser de um app ou do banner de privacidade da Shopify, e não da section `popup` do Volume.
 - Existe o block gerado `blocks/ai_gen_block_1b77384.liquid` (padrão de bloco criado por IA/Sidekick).
 
 ## Dados
@@ -57,7 +57,7 @@
 - `settings_data.json`, `config/` e templates JSON podem sobrescrever a configuração da loja se forem commitados sem intenção.
 - Até 13/11/2026 o trabalho vinha direto pelo editor Shopify na `master`, sem PRs. O fluxo oficial passa a ser branch + PR + review do bot Revisor, com merge manual do Kariston.
 - A branch `master` **não está protegida** no GitHub: um push acidental é suficiente para ir ao ar.
-- O pop-up de cookies da PAR-65 pode não estar no tema. Conferir se é app/banner de privacidade antes de editar `popup.liquid`.
+- O pop-up de cookies pode não estar no tema. Conferir se é app/banner de privacidade antes de editar `popup.liquid`.
 - O loader do RD Station no final de `theme.liquid` é hardcoded e entra na avaliação de performance (PAR-55, GTmetrix, está no Backlog).
 
 ## Histórico de mudanças relevantes
@@ -67,3 +67,4 @@
 | 2026-08-19 | "initial commit" de DennerMoraes; repositório `checkstore/ordo` criado. | |
 | 2026-08-19 a 2026-11-13 | Syncs contínuos do Shopify bot na `master` (editor: ORDO STUDIOS, Mayara Silveira, Sidekick). Sem PRs. | |
 | 2026-11-13 | Temas na loja: publicado `ordo/master` (id 148453195853, ligado à branch `master`); preview `ordo/PAR-65-preview` (id 186656129101, não publicado, criado para a PAR-65). | PAR-65 |
+| 2026-12-08 | PAR-65 (fonte do pop-up de aceite de cookies) concluída. | PAR-65 |

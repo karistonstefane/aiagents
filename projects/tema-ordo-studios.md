@@ -11,7 +11,7 @@
 - **Loja:** `ordem-paranormal.myshopify.com` (domínio público `ordostudios.com`), só produção.
 - **Domínio:** `ordostudios.com`
 - **Tema publicado / base:** conectado à branch `master`. Pelos commits do Shopify bot, o nome do tema no admin parece ser `ordo/master` (Volume 7.0.0, Staylime). Id numérico: não informado. É a **loja de produção**: qualquer merge ou push na `master` vai para a loja ao vivo. Não há loja de desenvolvimento.
-- **Plano:** **não é Shopify Plus** (resposta do cliente na PAR-68, 03/12/2026)
+- **Plano:** **Grow** (Kariston, 08/12/2026; não é Plus, conforme a resposta do cliente na PAR-68 em 03/12/2026)
 
 ## Repositório
 
@@ -41,7 +41,7 @@ Tarefas com impacto visual/UI passam pelo Designer depois da validação do Kari
 - **Projeto / prefixo:** `PAR` (nome: Ordem Paranormal)
 - **Filtro do Gerente:** `project = PAR AND status = "Para fazer" AND assignee = "Kariston Stefane"`
 - **Reuniões externas:** `PAR-2` (título no Jira: "Reuniões Internas/Externas")
-- **Reuniões internas:** não informado (as internas da Checkstore em geral vão na `CKS-2623`)
+- **Reuniões internas:** `PAR-3` ("Atividades operacionais"), quando não houver tarefa específica (Kariston, 08/12/2026)
 
 ## Contatos
 
@@ -65,5 +65,4 @@ Tarefas com impacto visual/UI passam pelo Designer depois da validação do Kari
 
 - Confirmar no admin o nome do tema publicado (levantamento de 13/11/2026: `ordo/master`, id `148453195853`).
 - Tema de preview não publicado: existia `ordo/PAR-65-preview` (id `186656129101`, criado em 13/11/2026 para a PAR-65). Para as próximas tarefas, criar um preview novo antes do PR, para o Revisor e o Kariston testarem sem afetar a loja ao vivo.
-- PAR-65 (fonte do pop-up de aceite de cookies): estado atual não informado (levantamento de 13/11/2026: em **Para fazer**). A palavra "cookie" não aparece no tema: o pop-up pode ser de um app ou do banner de privacidade da Shopify, e não da section `popup` do Volume.
 - PAR-68 (orçamento de pentest): tratada com a GP, fora do código do tema.

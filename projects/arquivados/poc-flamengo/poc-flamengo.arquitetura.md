@@ -1,6 +1,6 @@
 # Arquitetura: POC - Flamengo
 
-> Mantido pelo Dev (PR separado no `aiagents`) quando a mudança afetar a arquitetura. **Time inativo desde 2026-11-26**, então este arquivo é o registro final do que foi decidido e construído. Fatos de decisões do Kariston e dos repositórios. O que não se sabe: `não informado`. Sem credenciais.
+> Mantido pelo Dev (PR separado no `aiagents`) quando a mudança afetar a arquitetura. **Time arquivado em 2026-12-08** (inativo desde 2026-11-26), então este arquivo é o registro final do que foi decidido e construído. Fatos de decisões do Kariston e dos repositórios. O que não se sabe: `não informado`. Sem credenciais.
 
 ## Visão geral
 
@@ -65,3 +65,4 @@ Escopo decidido pelo Kariston (o que foi de fato entregue e os arquivos exatos: 
 | 2026-11-24 | Início da POC em monorepo (`app/` e `theme/`) | CKS-2638 |
 | 2026-11-25 | Separação em dois repositórios; app na raiz; porta `3015` e documentação de deploy | CKS-2638 / poc-flamengo-app#1 e #2 |
 | 2026-11-26 | Saída do projeto: extensões e Functions removidas da `master` do app (backup em `backup/poc-flamengo-completo`) | CKS-2638 |
+| 2026-12-08 | Time arquivado: arquivos movidos para `projects/arquivados/poc-flamengo/`, com as instruções e os perfis dos 6 bots; os bots são excluídos depois do merge. | — |

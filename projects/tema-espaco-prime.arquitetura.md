@@ -4,8 +4,8 @@
 
 ## Visão geral
 
-- Loja da Espaço Prime (bebidas): `espaco-prime-05iifq98.myshopify.com`. Modelo: B2C com venda para CNPJ (atacado/B2B nativo da Shopify, épico EP-91 "Venda CNPJ"). Plano: **não é Shopify Plus** (Kariston, 27/11/2026); plano exato não informado.
-- Domínio customizado: não informado (o e-mail de atendimento usa `espacoprime.com.br`; DNS em EP-15, Backlog).
+- Loja da Espaço Prime (bebidas): `espaco-prime-05iifq98.myshopify.com`. Modelo: B2C com venda para CNPJ (atacado/B2B nativo da Shopify, épico EP-91 "Venda CNPJ"). Plano: **Grow**, não é Plus (Kariston, 27/11 e 08/12/2026).
+- Domínio customizado: ainda não definido (Kariston, 08/12/2026; DNS em EP-15, Backlog).
 - Tema conectado à branch `master`: "[Check] Desenvolvimento", base **Expanse 10.0.1** (Archetype Themes). É o tema **publicado (MAIN)**, id `190697963841` (confirmado em 27/11/2026): **merge na `master` = publicação**. Único outro tema: "Cópia de Expanse" (não publicado). Enquanto a loja não está em produção, não há tema de preview: o teste é feito no tema publicado depois do merge (Kariston, 27/11/2026).
 
 ## Stack e repositório
@@ -81,3 +81,4 @@
 | 2026-11-27 | Definição do time "Tema - Espaço Prime" e levantamento inicial desta arquitetura. | |
 | 2026-11-27 | Cadastro B2B: metafields da empresa, Flow de aprovação, rascunho do Flow de reforço, 6 empresas corrigidas e snippet `b2b-cart-attributes` no tema. | EP-92 / checkstore/espaco-prime#1 |
 | 2026-11-27 | EP-92 em Homologação: Kariston ativou o Flow "EP-92 Aprovação B2B (Forms)", publicou o novo rascunho do Flow "Adiciona informações fiscais ao pedido", desativou os 3 Flows antigos, mergeou o PR do tema e confirmou que os atributos chegam ao pedido. Teste do cliente com a GP. | EP-92 / checkstore/espaco-prime#1 |
+| 2026-12-08 | Homologação da EP-92 concluída (Kariston). | EP-92 |

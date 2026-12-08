@@ -1,5 +1,5 @@
 {
-  "$comment": "Mapa projeto -> ids dos bots. Mantido pelo Mestre. Ids ficam null ate os bots serem criados.",
+  "$comment": "Mapa projeto -> ids dos bots. Mantido pelo Mestre. Ids ficam null ate os bots serem criados. Times com status \"arquivado\" ficam em projects/arquivados/ e nao sao sincronizados.",
   "synced_commit": null,
   "shared": {
     "mestre": "782dbb7d-7ebf-4570-b3dd-eece7c81b2ef",
@@ -226,7 +226,7 @@
     },
     "poc-flamengo": {
       "name": "POC - Flamengo",
-      "file": "projects/poc-flamengo.md",
+      "file": "projects/arquivados/poc-flamengo/poc-flamengo.md",
       "jira": [
         "CKS-2638"
       ],
@@ -246,7 +246,8 @@
         "figma": "não informado",
         "focus": "Tema e Polaris / App Home e extensoes"
       },
-      "architecture": "projects/poc-flamengo.arquitetura.md",
+      "architecture": "projects/arquivados/poc-flamengo/poc-flamengo.arquitetura.md",
+      "bots_note": "Ids dos bots originais, excluidos depois do merge do arquivamento. Instrucoes e perfis para recriar em projects/arquivados/poc-flamengo/bots/.",
       "bots": {
         "gerente": "07845685-b0fc-4e14-9172-6fbcbffad9e4",
         "designer": "caa5c1be-e8ab-4af5-87f4-e0b712573873",
@@ -255,8 +256,10 @@
         "revisor_tema": "fc583d6b-0845-4adf-a958-002623d0bcef",
         "revisor_app": "86495b45-1108-4b8d-acd7-4cfd38afd6eb"
       },
-      "status": "inativo",
-      "status_note": "Time inativo desde 2026-11-26: a Checkstore saiu do projeto Flamengo e perdeu o acesso de administrador a loja.",
+      "status": "arquivado",
+      "status_note": "Time arquivado em 2026-12-08 (inativo desde 2026-11-26: a Checkstore saiu do projeto Flamengo e perdeu o acesso de administrador a loja). Nao recompor nem acionar estes bots.",
+      "archived_at": "2026-12-08",
+      "archive_dir": "projects/arquivados/poc-flamengo/",
       "store": "totvsrj-flamengo-dc-qdqdjscj.myshopify.com",
       "repos": {
         "tema": {
