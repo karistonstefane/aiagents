@@ -95,7 +95,21 @@ O que não for confirmado fica como `A CONFIRMAR` (arquivo do projeto) ou `não 
 
 - Mudou algo no `aiagents` (merge na `main`)? O Mestre recompõe a instrução dos bots afetados e registra o commit em `synced_commit` no `registry.json` (ver **Sincronização** no README).
 - A arquitetura é atualizada pelo Dev, no mesmo ciclo do PR de desenvolvimento, num PR separado no `aiagents`.
-- Time encerrado (ex.: POC que acabou): mantenha os arquivos e registre o encerramento em **Pendências conhecidas** do arquivo do projeto e no **Histórico** da arquitetura.
+- Time encerrado (ex.: POC que acabou): registre o encerramento em **Pendências conhecidas** do arquivo do projeto e no **Histórico** da arquitetura. Se o Kariston decidir que o time não volta, arquive (4.5).
+
+### 4.5 Arquivar um time
+
+Arquivar = guardar tudo o que é preciso para recriar os bots iguais e depois excluí-los. Detalhes em `projects/arquivados/README.md`.
+
+1. Confirme com o Kariston que o time será arquivado.
+2. Num PR no `aiagents` (branch `docs/arquivar-<slug>`):
+   - mova `projects/<slug>.md` e `projects/<slug>.arquitetura.md` para `projects/arquivados/<slug>/` (`git mv`) e marque os dois como arquivados, com a data;
+   - copie a instrução completa de cada bot (`/home/box/aiagents-bots/<slug>/<papel>.md`) para `projects/arquivados/<slug>/bots/<papel>.md`;
+   - grave em `projects/arquivados/<slug>/bots/perfis.json` o nome, a descrição e a aparência de cada bot, e liste nome e id em `bots/README.md`, com o que estiver desatualizado nas instruções;
+   - no `registry.json`: `status: "arquivado"`, `archived_at`, `archive_dir` e os novos caminhos de `file` e `architecture`; os ids ficam como registro;
+   - no README: tire o time da tabela de **Times**, inclua em **Times arquivados** e atualize a árvore; inclua o time na tabela de `projects/arquivados/README.md`.
+3. Antes de abrir o PR, confira que não há credenciais, tokens, senhas, machineId nem e-mails de cliente nos arquivos copiados (o repositório é público).
+4. **Não faça merge e não exclua bots.** Depois do merge, o Kariston exclui os bots do time (o Mestre informa a lista com nome e id).
 
 ## 5. Regra do PR separado no `aiagents`
 

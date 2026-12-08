@@ -9,9 +9,9 @@
 ## Loja(s)
 
 - **Loja:** `espaco-prime-05iifq98.myshopify.com`
-- **Domínio:** A CONFIRMAR (o e-mail de atendimento da loja usa `espacoprime.com.br`; a configuração de DNS, EP-15, está em Backlog)
-- **Tema publicado / base:** "[Check] Desenvolvimento" (Expanse 10.0.1, Archetype Themes), conectado à `master`. Se é o tema publicado: A CONFIRMAR. Id numérico do tema: não informado.
-- **Plano:** **não é Shopify Plus** (confirmado pelo Kariston em 27/11/2026). Plano exato: não informado.
+- **Domínio:** ainda não definido (Kariston, 08/12/2026). A configuração de DNS (EP-15) está em Backlog.
+- **Tema publicado / base:** "[Check] Desenvolvimento" (Expanse 10.0.1, Archetype Themes), conectado à `master`. É o tema publicado (MAIN), confirmado em 27/11/2026. Id numérico do tema: não informado.
+- **Plano:** **não é Shopify Plus** (confirmado pelo Kariston em 27/11/2026). Plano: **Grow** (Kariston, 08/12/2026).
 
 ## Repositório
 
@@ -66,6 +66,6 @@ Tarefas com impacto visual/UI passam pelo Designer depois da validação do Kari
 
 ## Pendências conhecidas
 
-- EP-92 (Fluxo de cadastro B2B): entregue em Homologação em 27/11/2026; o teste do cliente ficou com a GP (Mayara Silveira). Resultado da homologação: não informado.
-- Domínio e se "[Check] Desenvolvimento" é o tema publicado: A CONFIRMAR.
+- EP-92 (Fluxo de cadastro B2B): homologação **concluída** (Kariston, 08/12/2026). Em 08/12/2026 a tarefa ainda aparecia como "Homologação" no Jira.
+- Domínio: ainda não definido.
 - Quais campos a Anymarket lê do pedido (`note_attributes`, nota, `company`) e qual é a integração com o ERP: A CONFIRMAR.

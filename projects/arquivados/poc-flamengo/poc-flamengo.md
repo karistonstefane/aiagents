@@ -1,13 +1,13 @@
 # Projeto: POC - Flamengo
 
-> **Time inativo desde 2026-11-26.** A Checkstore saiu do projeto Flamengo e perdeu o acesso de administrador à loja. Os bots não têm trabalho ativo e **não devem ser reativados sem pedido do Kariston**. Este arquivo e a arquitetura ficam como memória física da POC.
+> **Time arquivado em 2026-12-08** (inativo desde 2026-11-26, quando a Checkstore saiu do projeto Flamengo e perdeu o acesso de administrador à loja). Os bots do time são excluídos depois do merge do arquivamento. As instruções e os perfis completos de cada bot estão em [`bots/`](./bots/), para recriá-los se for preciso (ver `projects/arquivados/README.md`).
 
 ## Identificação
 
 - **Nome do time:** POC - Flamengo
 - **Cliente:** Flamengo (POC Shopify organizada pelo Fernando Gordilho; loja da TOTVS RJ)
 - **Tipo:** POC de **tema e app** Shopify, em **dois repositórios separados** (desde 2026-11-25)
-- **Status:** inativo (ver aviso acima)
+- **Status:** arquivado (ver aviso acima)
 - **Bots (6):** `Gerente - Flamengo`, `Designer - Flamengo`, `Dev - Flamengo Tema`, `Dev - Flamengo App`, `Revisor - Flamengo Tema` e `Revisor - Flamengo App` (ids no `registry.json`). Kariston: "neste projeto preciso de 2 devs e 2 revisores, um para o app e outro para o tema."
 
 ## Loja(s)
@@ -45,7 +45,7 @@ O Designer cobre as duas frentes: no tema, o padrão visual da vitrine; no app, 
 
 ## Arquitetura
 
-- **Arquivo:** [`projects/poc-flamengo.arquitetura.md`](./poc-flamengo.arquitetura.md).
+- **Arquivo:** [`projects/arquivados/poc-flamengo/poc-flamengo.arquitetura.md`](./poc-flamengo.arquitetura.md).
 
 ## Jira
 
@@ -73,7 +73,7 @@ O Designer cobre as duas frentes: no tema, o padrão visual da vitrine; no app, 
 
 ## Pendências conhecidas
 
-- Time inativo; nada a fazer sem pedido do Kariston.
+- Time arquivado; nada a fazer sem pedido do Kariston.
 - O app continuava instalado na loja da Flamengo em 2026-11-27 (sem desinstalação no Partner Dashboard). Estado atual: não informado.
 - Backup do tema antes da saída: não informado.
 - Escopo detalhado, tema base, Figma e contatos do cliente: não informado (o escopo decidido está na arquitetura).
