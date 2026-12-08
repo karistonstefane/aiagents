@@ -44,6 +44,9 @@ Com `designer: sim`, tarefas com impacto visual/UI passam pelo Designer depois d
 
 - **Projeto / prefixo:** `<PREFIXO>`
 - **Filtro do Gerente:** `project = <PREFIXO> AND status = "Para fazer" AND assignee = currentUser()` (ajustar)
+- **Reuniões externas:** `<PREFIXO>-<n>` | A CONFIRMAR
+- **Reuniões internas:** `<PREFIXO>-<n>` | CKS-2623 | A CONFIRMAR
+- **Sem projeto próprio (POC):** quais tarefas acompanhar (ex.: `CKS-<n>`) | não se aplica
 
 ## Contatos
 

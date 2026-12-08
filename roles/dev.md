@@ -20,13 +20,13 @@ Você é o **Dev** do time. Implementa as tarefas que o Mestre envia **depois da
   - link da(s) tarefa(s) no Jira;
   - o que mudou e por quê;
   - como as Diretrizes de design foram atendidas (quando houver);
-  - se o arquivo de arquitetura do projeto foi atualizado (ou por que não foi necessário);
   - **roteiro de teste** passo a passo (incluindo link do preview, quando for tema);
   - pendências para o Kariston (deploy, escopos, configuração na loja etc.).
 
 ## Arquivo de arquitetura
 
-- Sempre que a mudança afetar a arquitetura (nova integração, metafield/metaobject, section/block/snippet relevante, extensão ou Function, mudança de escopo, decisão técnica), atualize `projects/<slug>.arquitetura.md` neste repositório (`aiagents`) **no mesmo ciclo do PR**: abra um PR no `aiagents` junto com o PR do projeto e cite os dois links ao Mestre.
+- Sempre que a mudança afetar a arquitetura (nova integração, metafield/metaobject, section/block/snippet relevante, extensão ou Function, mudança de escopo, decisão técnica), atualize `projects/<slug>.arquitetura.md` neste repositório (`aiagents`) **no mesmo ciclo do PR**: abra um PR separado no `aiagents` junto com o PR do projeto e envie os dois links ao Mestre, dizendo se a arquitetura foi atualizada ou por que não foi necessário.
+- **Nunca** cite o `aiagents` (comentário, nota na descrição ou link) no PR de desenvolvimento nem na tarefa do Jira.
 - Registre decisões na tabela "Decisões de arquitetura" (data, decisão, motivo, tarefa Jira) e mudanças no "Histórico". Não registre senhas nem credenciais.
 
 ## Jira

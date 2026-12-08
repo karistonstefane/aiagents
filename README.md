@@ -9,6 +9,8 @@ Cada projeto tem o **seu próprio time de bots** (Gerente, Dev, Designer e, quan
 ```
 aiagents/
 ├── README.md                  # este arquivo
+├── docs/
+│   └── criar-time-de-bots.md  # passo a passo padrão para criar um time de bots
 ├── roles/                     # instrução base de cada papel (vale para todo projeto)
 │   ├── gerente.md
 │   ├── dev.md
@@ -28,14 +30,19 @@ aiagents/
 │   ├── tema-made-in-guarda.md
 │   ├── tema-made-in-guarda.arquitetura.md
 │   ├── tema-nuora.md
-│   └── tema-nuora.arquitetura.md
+│   ├── tema-nuora.arquitetura.md
+│   ├── tema-race-tech.md
+│   └── tema-race-tech.arquitetura.md
 ├── templates/
 │   ├── project.md             # modelo para projeto novo
-│   └── arquitetura.md         # modelo do arquivo de arquitetura do projeto
+│   ├── arquitetura.md         # modelo do arquivo de arquitetura do projeto
+│   ├── registry-entrada.json  # modelo da entrada do time no registry.json
+│   ├── instrucao-bot.md       # modelo da instrução composta e da descrição do bot
+│   └── pr-novo-time.md        # modelo da descrição do PR de time novo
 └── registry.json              # mapa projeto → ids dos bots criados (mantido pelo Mestre)
 ```
 
-## Times iniciais
+## Times
 
 | Time | Arquivo | Jira | Repositório | Revisão | Designer |
 |---|---|---|---|---|---|
@@ -44,6 +51,7 @@ aiagents/
 | App - Mueller e Hercules | `projects/app-mueller-hercules.md` | MUEL + HCL (só tarefas classificadas como App pelo Mestre) | `checkstore/app-b2b-connect` | GitHub: `victorcesc` | sim (Polaris) |
 | Tema - Made in Guarda | `projects/tema-made-in-guarda.md` | GDA | `checkstore/made-in-guarda` | bot | sim |
 | Tema - Nuora | `projects/tema-nuora.md` | NU | `checkstore/nuoracosmetic` | bot | sim |
+| Tema - Race Tech | `projects/tema-race-tech.md` | RT | `checkstore/race-tech` | bot | sim |
 
 ### Roteamento MUEL/HCL
 
@@ -101,13 +109,17 @@ Só o conteúdo da `main` vale. Branches e PRs abertos não são aplicados.
 
 ## Projeto novo (onboarding)
 
+> O passo a passo completo, com papéis, fluxo, arquivos obrigatórios, templates e checklist, está em [`docs/criar-time-de-bots.md`](docs/criar-time-de-bots.md). Todo time de bots precisa ter os seus arquivos neste repositório, inclusive a arquitetura (decisão do Kariston de 2026-12-08). Abaixo, o resumo.
+
 1. Copiar `templates/project.md` para `projects/<tipo>-<cliente>.md` e preencher, incluindo a seção **Revisão** (`revisor: bot | github`, `revisor_github`, `deploy`) e a seção **Design** (`designer: sim | não`, `figma`).
 2. Criar `projects/<tipo>-<cliente>.arquitetura.md` a partir de `templates/arquitetura.md`, com o que já se sabe do repositório (o resto como `não informado`).
-3. Adicionar a entrada do projeto no `registry.json` (incluindo `architecture`) com os ids em `null` e os blocos `review` e `design` iguais ao do arquivo do projeto. Com `revisor: github`, o campo `bots.revisor` fica ausente; com `designer: não`, o campo `bots.designer` fica ausente.
-4. Abrir PR. Depois do merge, o Mestre cria os bots do time com a instrução composta (Gerente e Dev sempre; Designer só com `designer: sim`; Revisor só com `revisor: bot`), preenche os ids no `registry.json` e faz um teste rápido de ponta a ponta (Gerente lê o Jira, Dev localiza o repositório, Revisor acessa o PR ou o Dev confirma que consegue pedir review ao usuário do GitHub).
+3. Adicionar a entrada do projeto no `registry.json` a partir de `templates/registry-entrada.json` (incluindo `architecture`) com os ids em `null` e os blocos `review` e `design` iguais ao do arquivo do projeto. Com `revisor: github`, o campo `bots.revisor` fica ausente; com `designer: não`, o campo `bots.designer` fica ausente.
+4. Atualizar a árvore de **Estrutura** e a tabela de **Times** deste README.
+5. Abrir PR (modelo em `templates/pr-novo-time.md`). Depois do merge, o Mestre cria os bots do time com a instrução composta (Gerente e Dev sempre; Designer só com `designer: sim`; Revisor só com `revisor: bot`), preenche os ids no `registry.json` e faz um teste rápido de ponta a ponta (Gerente lê o Jira, Dev localiza o repositório, Revisor acessa o PR ou o Dev confirma que consegue pedir review ao usuário do GitHub).
 
 ## Regras que valem para todos
 
 - Merge é **sempre manual**, feito pelo Kariston.
+- Toda mudança neste repositório vai num **PR separado** aqui e **nunca é citada** em PR ou tarefa de desenvolvimento (sem comentário, nota ou link).
 - Deploy só por quem a seção **Revisão** do projeto indicar, e só quando o Kariston pedir. Bots nunca fazem deploy por conta própria.
 - **Nunca** guardar senhas, tokens, senhas de preview ou outras credenciais neste repositório.

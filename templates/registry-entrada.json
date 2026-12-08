@@ -1,0 +1,31 @@
+{
+  "$comment": "Modelo de entrada para registry.json -> projects. Copie o bloco de <slug> para o fim de projects, troque os valores e apague as chaves $comment. Ids ficam null ate os bots serem criados. Com revisor github, remova bots.revisor; com designer nao, remova bots.designer. POC com app e tema: use dev_tema, revisor_tema, dev_app, revisor_app e review.pairs.",
+  "<slug>": {
+    "name": "<Tipo> - <Cliente>",
+    "file": "projects/<slug>.md",
+    "jira": [
+      "<PREFIXO>"
+    ],
+    "$comment_jira_note": "Opcional. Use quando nao houver projeto Jira proprio (ex.: tarefas CKS-...).",
+    "jira_note": null,
+    "review": {
+      "revisor": "bot",
+      "revisor_github": null,
+      "deploy": "Kariston"
+    },
+    "forwards_to_mestre": [
+      "<PREFIXO>"
+    ],
+    "design": {
+      "designer": "sim",
+      "figma": "não informado"
+    },
+    "architecture": "projects/<slug>.arquitetura.md",
+    "bots": {
+      "gerente": null,
+      "dev": null,
+      "designer": null,
+      "revisor": null
+    }
+  }
+}
