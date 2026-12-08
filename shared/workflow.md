@@ -36,9 +36,13 @@ O custom app B2B (`checkstore/app-b2b-connect`, pasta local `ca-herculesmueller`
 Cada projeto tem `projects/<slug>.arquitetura.md` (modelo em `templates/arquitetura.md`) com visão geral, stack, integrações, apps/extensões, dados, módulos principais, decisões de arquitetura, armadilhas e histórico.
 
 - **Quem lê:** o Mestre e o Especialista Shopify no refinamento, antes de propor solução; o Designer antes de propor diretrizes; o Dev antes de implementar.
-- **Quem atualiza:** o Dev, **no mesmo ciclo do PR** (como o arquivo vive neste repositório, ele abre um PR complementar no `aiagents` junto com o PR do projeto e cita os dois), sempre que a mudança afetar a arquitetura (nova integração, metafield, section/block, extensão, Function, decisão).
-- **Quem confere:** o Revisor (bot). Nos projetos com revisor no GitHub, o Dev declara no PR se o arquivo foi atualizado ou por que não foi necessário.
+- **Quem atualiza:** o Dev, **no mesmo ciclo do PR** (como o arquivo vive neste repositório, ele abre um PR separado no `aiagents` junto com o PR do projeto e envia os dois links ao Mestre; o PR do `aiagents` **nunca** é citado no PR de desenvolvimento nem na tarefa do Jira), sempre que a mudança afetar a arquitetura (nova integração, metafield, section/block, extensão, Function, decisão).
+- **Quem confere:** o Revisor (bot). Nos projetos com revisor no GitHub, o Dev informa ao Mestre se o arquivo foi atualizado ou por que não foi necessário (sem citar o `aiagents` no PR de desenvolvimento).
 - **Decisão (2026-11-10):** o Kariston escolheu manter um arquivo de arquitetura por projeto **em vez de um bot Arquiteto**. Um bot Arquiteto pode ser reavaliado se os arquivos ficarem grandes demais ou se as soluções propostas continuarem errando por falta de contexto.
+
+## Time novo
+
+- Todo time de bots é criado seguindo `docs/criar-time-de-bots.md`, com arquivo do projeto, arquivo de arquitetura, entrada no `registry.json` e linha no README.
 
 ## Jira: sprint
 
