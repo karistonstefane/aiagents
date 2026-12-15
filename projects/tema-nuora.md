@@ -10,20 +10,21 @@
 
 - **Loja:** `nuora-cosmetic.myshopify.com`
 - **Domínio:** `nuora.com.br`
-- **Tema publicado:** "[CS] Check V3" (Horizon 3.3.1, id 150333259818), conforme 25/11/2026 (NU-67). O id 146770460714 ("[CS] Check V1" de 06/11/2026) não existe mais.
-- **Tema conectado à `master`:** um "[CS] Check V1" **não publicado** (#150218735658 ou #150255403050, não confirmado qual).
+- **Tema publicado e conectado à `master`:** "[CS] Check V5 - Não despublicar" (Horizon 3.3.1, id 150255403050), conforme 15/12/2026.
+- **Cópia não conectada:** "[CS] Check V5 - PARA LANÇAMENTO" (id 150342336554). Os ajustes dela foram trazidos para a `master` pelo [PR #3](https://github.com/checkstore/nuoracosmetic/pull/3) em 15/12/2026.
+- Anteriores: "[CS] Check V3" (#150333259818), publicado em 25/11/2026 (NU-67). O id 146770460714 ("[CS] Check V1" de 06/11/2026) não existe mais.
 
 ## Repositório
 
 - **Local:** `~/projects/nuoracosmetic` (`C:\Users\Kariston\projects\nuoracosmetic`)
 - **GitHub:** `checkstore/nuoracosmetic`
-- **Branch base:** `master` (conectada ao "[CS] Check V1" não publicado, não ao V3 publicado: merge nela atualiza o V1 conectado; quem publica é o Kariston)
+- **Branch base:** `master` (conectada ao tema publicado "[CS] Check V5 - Não despublicar": merge nela publica direto na loja; quem faz é o Kariston)
 
 ## Revisão
 
 - **revisor:** `bot`
 - **revisor_github:** —
-- **deploy:** Kariston (o merge na `master` atualiza o V1 conectado; a publicação na loja é feita pelo Kariston)
+- **deploy:** Kariston (o merge na `master` publica o tema conectado, que é o publicado)
 
 ## Design
 
