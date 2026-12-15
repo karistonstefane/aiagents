@@ -11,7 +11,7 @@
 - **Loja:** `nuora-cosmetic.myshopify.com`
 - **Domínio:** `nuora.com.br`
 - **Tema publicado e conectado à `master`:** "[CS] Check V5 - Não despublicar" (Horizon 3.3.1, id 150255403050), conforme 15/12/2026.
-- **Cópia não conectada:** "[CS] Check V5 - PARA LANÇAMENTO" (id 150342336554). Os ajustes dela foram trazidos para a `master` pelo [PR #3](https://github.com/checkstore/nuoracosmetic/pull/3) em 15/12/2026.
+- **Cópia não conectada:** "[CS] Check V5 - PARA LANÇAMENTO" (id 150342336554). Os ajustes dela estão no [PR #3](https://github.com/checkstore/nuoracosmetic/pull/3) (aberto em 15/12/2026; o merge é do Kariston).
 - Anteriores: "[CS] Check V3" (#150333259818), publicado em 25/11/2026 (NU-67). O id 146770460714 ("[CS] Check V1" de 06/11/2026) não existe mais.
 
 ## Repositório
